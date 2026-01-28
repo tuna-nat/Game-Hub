@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { DIFFICULTIES, DifficultyLevel } from '@/config/e-card/difficulty';
 import clsx from 'clsx';
 import { AlertTriangle, Brain, Skull } from 'lucide-react';
+import { Variants } from "framer-motion";
 
 interface DifficultySelectorProps {
   onSelect: (level: DifficultyLevel) => void;
@@ -17,7 +18,7 @@ const containerVariants = {
   }
 };
 
-const itemVariants = {
+const itemVariants: Variants  = {
   hidden: { y: 20, opacity: 0, scale: 0.95 },
   visible: { 
     y: 0, opacity: 1, scale: 1,

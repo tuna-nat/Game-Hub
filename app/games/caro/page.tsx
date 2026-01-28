@@ -16,8 +16,9 @@ import { getTurnDuration } from '@/config/caro/pressure';
 import { GameState, Player } from '@/lib/games/caro/types';
 import { AI_SYMBOL, PLAYER_SYMBOL } from '@/config/caro/constants';
 import { DifficultyLevel } from '@/config/caro/difficulty';
+import { withLandscapeOnly } from '@/components/hoc/withLandscapeOnly';
 
-export default function CaroGamePage() {
+function CaroGamePage() {
   const [gameState, setGameState] = useState<GameState>({
     board: createInitialBoard(),
     turn: PLAYER_SYMBOL,
@@ -167,3 +168,5 @@ export default function CaroGamePage() {
     </div>
   );
 }
+
+export default withLandscapeOnly(CaroGamePage);
