@@ -18,12 +18,21 @@ const containerVariants = {
   }
 };
 
-const itemVariants: Variants  = {
-  hidden: { y: 20, opacity: 0, scale: 0.95 },
-  visible: { 
-    y: 0, opacity: 1, scale: 1,
-    transition: { type: "spring", stiffness: 50 } 
-  }
+const itemVariants: Variants = {
+  hidden: {
+    y: 20,
+    opacity: 0,
+    scale: 0.95,
+  },
+  visible: {
+    y: 0,
+    opacity: 1,
+    scale: 1,
+    transition: {
+      type: "spring",
+      stiffness: 300,
+    },
+  },
 };
 
 export default function DifficultySelector({ onSelect }: DifficultySelectorProps) {

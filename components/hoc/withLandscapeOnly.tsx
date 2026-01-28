@@ -26,7 +26,7 @@ export function withLandscapeOnly<P extends object>(WrappedComponent: ComponentT
     // 2. Portrait Mode: Render the Blocking Overlay
     // We intentionally render ONLY the overlay here.
     if (!isLandscape) {
-      return <OrientationOverlay />;
+      return <OrientationOverlay isLandscape = { isLandscape } />;
     }
 
     // 3. Landscape Mode: Render the Game
