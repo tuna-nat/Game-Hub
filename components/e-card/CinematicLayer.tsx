@@ -1,7 +1,7 @@
 'use client';
 
 import { motion, AnimatePresence } from 'framer-motion';
-import { countdownZoom } from '@/lib/animations';
+import { countdownZoom } from '@/lib/games/e-card/animations';
 
 interface CinematicLayerProps {
   countdownValue: number | null; // 3, 2, 1, or null

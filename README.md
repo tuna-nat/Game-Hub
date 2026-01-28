@@ -34,3 +34,82 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+```
+game_hub
+├─ app
+│  ├─ favicon.ico
+│  ├─ games
+│  │  ├─ e-card
+│  │  │  └─ page.tsx
+│  │  └─ stickman
+│  │     └─ page.tsx
+│  ├─ globals.css
+│  ├─ layout.tsx
+│  └─ page.tsx
+├─ components
+│  ├─ e-card
+│  │  ├─ CardVisual.tsx
+│  │  ├─ CinematicLayer.tsx
+│  │  ├─ DifficultySelector.tsx
+│  │  └─ PressureTimer.tsx
+│  ├─ GameCard.tsx
+│  ├─ hoc
+│  │  └─ withLandscapeOnly.tsx
+│  ├─ HubTitle.tsx
+│  ├─ stickman
+│  │  └─ GameStage.tsx
+│  └─ ui
+│     └─ OrientationOverlay.tsx
+├─ config
+│  ├─ e-card
+│  │  ├─ card-assets.ts
+│  │  ├─ cheats.ts
+│  │  └─ difficulty.ts
+│  └─ games.ts
+├─ eslint.config.mjs
+├─ hooks
+│  └─ useIsLandscape.ts
+├─ lib
+│  └─ games
+│     ├─ e-card
+│     │  ├─ animations.ts
+│     │  ├─ cheat-system.ts
+│     │  ├─ logic.ts
+│     │  └─ opponent.ts
+│     └─ stickman
+│        ├─ animation
+│        │  ├─ AnimationController.ts
+│        │  ├─ AnimationLibrary.ts
+│        │  └─ types.ts
+│        ├─ combat
+│        │  ├─ CombatSystem.ts
+│        │  └─ types.ts
+│        ├─ config.ts
+│        ├─ entities
+│        │  └─ Stickman.ts
+│        ├─ GameApp.ts
+│        └─ InputManager.ts
+├─ next.config.ts
+├─ package-lock.json
+├─ package.json
+├─ postcss.config.mjs
+├─ public
+│  ├─ assets
+│  │  └─ images
+│  │     └─ e-card
+│  │        ├─ citizen.jpg
+│  │        ├─ emperor.jpg
+│  │        └─ slave.jpg
+│  ├─ file.svg
+│  ├─ globe.svg
+│  ├─ next.svg
+│  ├─ vercel.svg
+│  └─ window.svg
+├─ README.md
+├─ tailwind.config.ts
+├─ tsconfig.json
+└─ types
+   └─ index.ts
+
+```

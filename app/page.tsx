@@ -3,7 +3,7 @@
 
 import { motion } from 'framer-motion';
 import { GAMES } from '@/config/games';
-import { containerStagger } from '@/lib/animations';
+import { containerStagger } from '@/lib/games/e-card/animations';
 import GameCard from '@/components/GameCard';
 import HubTitle from '@/components/HubTitle';
 
@@ -32,10 +32,10 @@ export default function Home() {
         <motion.div 
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 1.5, duration: 1 }}
+          transition={{ delay: 1.2, duration: 1 }}
           className="mt-20 text-center font-mono text-xs text-neutral-700"
         >
-          SYSTEM STATUS: WATCHING • PING: 4ms • PROTOCOL v9.2.1
+          SYSTEM STATUS: WATCHING • PING: {Math.floor(Math.random() * 100)}ms • PROTOCOL v9.2.1
         </motion.div>
       </div>
     </main>

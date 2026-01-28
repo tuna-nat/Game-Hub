@@ -7,7 +7,7 @@ import {
 } from '@/lib/games/e-card/logic';
 import { selectOpponentCard } from '@/lib/games/e-card/opponent';
 import { TIMING, PSYCH_TEXTS, SHAKE_INTENSITY } from '@/config/e-card/card-assets';
-import { screenShake, flashEffect } from '@/lib/animations';
+import { screenShake, flashEffect } from '@/lib/games/e-card/animations';
 
 import CardVisual from '@/components/e-card/CardVisual';
 import PressureTimer from '@/components/e-card/PressureTimer';

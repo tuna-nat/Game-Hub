@@ -2,7 +2,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { textGlitch } from '@/lib/animations';
+import { textGlitch } from '@/lib/games/e-card/animations';
 
 export default function HubTitle() {
   return (

@@ -24,28 +24,28 @@ export const GAMES: Game[] = [
     thumbnailColor: '#ef4444', // Red-500
   },
   {
-    id: 'pattern-void',
-    title: 'Pattern Decay',
-    description: 'Memory retention trial. The sequence accelerates until you break.',
-    status: 'AVAILABLE',
-    difficulty: 'SEVERE',
-    playerCount: 129,
-    thumbnailColor: '#a855f7', // Purple-500
-  },
-  {
-    id: 'cipher-break',
-    title: 'Cryptic Gate',
+    id: 'caro',
+    title: 'Gomoku',
     description: 'Logic endurance test. Solve the entropy before the timer purges you.',
-    status: 'LOCKED',
+    status: 'AVAILABLE',
     difficulty: 'CRITICAL',
     playerCount: 0,
     thumbnailColor: '#22c55e', // Green-500
   },
   {
-    id: 'blind-faith',
-    title: 'Dark Echo',
+    id: 'reflex',
+    title: 'Reflex',
     description: 'Audio-only navigation. Trust your senses, not your sight.',
-    status: 'COMING_SOON',
+    status: 'AVAILABLE',
+    difficulty: 'IMPOSSIBLE',
+    playerCount: 0,
+    thumbnailColor: '#64748b', // Slate-500
+  },
+  {
+    id: 'falling-keys',
+    title: 'Falling Keys',
+    description: 'Audio-only navigation. Trust your senses, not your sight.',
+    status: 'AVAILABLE',
     difficulty: 'IMPOSSIBLE',
     playerCount: 0,
     thumbnailColor: '#64748b', // Slate-500

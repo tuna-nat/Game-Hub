@@ -8,7 +8,7 @@ import {
   useTransform
 } from 'framer-motion';
 import { Game } from '@/config/games';
-import { fadeInUp, idleBreathing, lockedPulse, impactShake } from '@/lib/animations';
+import { fadeInUp, idleBreathing, lockedPulse, impactShake } from '@/lib/games/e-card/animations';
 import { Lock, Activity, Users } from 'lucide-react';
 import clsx from 'clsx';
 import { MouseEvent } from 'react';
@@ -85,7 +85,7 @@ export default function GameCard({ game }: GameCardProps) {
               rest: { opacity: 0 },
               hover: { opacity: 1 }
             }}
-            className="absolute inset-0 z-[-1] bg-gradient-to-r from-transparent via-red-900/40 to-transparent w-[200%]"
+            className="absolute inset-0 z-[-1] bg-linear-to-r from-transparent via-red-900/40 to-transparent w-[200%]"
             animate={{
               x: ["-100%", "100%"]
             }}
